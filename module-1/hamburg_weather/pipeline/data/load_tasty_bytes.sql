@@ -70,7 +70,7 @@ CREATE TABLE OR ALTER {{env}}_tasty_bytes.raw_pos.country
 
 
 -- franchise table build
-CREATE OR ALTER TABLE {{env}}_tasty_bytes.raw_pos.franchise
+CREATE Table OR ALTER {{env}}_tasty_bytes.raw_pos.franchise
 (
    franchise_id NUMBER(38,0),
    first_name VARCHAR(16777216),
