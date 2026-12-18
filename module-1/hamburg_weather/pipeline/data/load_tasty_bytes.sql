@@ -57,7 +57,7 @@ raw zone table build
 -- country table build
 
 -- todo: complete table build
-CREATE TABLE OR ALTER {{env}}_tasty_bytes.raw_pos.country
+CREATE OR ALTER TABLE {{env}}_tasty_bytes.raw_pos.country
 (
    country_id NUMBER(18,0),
    country VARCHAR(16777216),
@@ -70,7 +70,7 @@ CREATE TABLE OR ALTER {{env}}_tasty_bytes.raw_pos.country
 
 
 -- franchise table build
-CREATE Table OR ALTER {{env}}_tasty_bytes.raw_pos.franchise
+CREATE OR ALTER TABLE {{env}}_tasty_bytes.raw_pos.franchise
 (
    franchise_id NUMBER(38,0),
    first_name VARCHAR(16777216),
